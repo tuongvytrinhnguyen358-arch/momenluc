@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Thí Nghiệm Mômen Lực 3D",
+  "description": "Mô phỏng 3D tương tác tìm hiểu tác dụng làm quay của lực quanh trục O (Hình 18.1 SGK), trực quan hóa trọng lực, cánh tay đòn và cân bằng mômen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
